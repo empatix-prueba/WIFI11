@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#00000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scrollpro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:id="@id/rl" android:background="@drawable/viewbg" android:layout_width="325.0dp" android:layout_height="400.0dp">
+            <ImageView android:id="@id/wmaestrotitle" android:layout_width="33.0dp" android:layout_height="33.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/wmaestro" android:layout_alignParentTop="true" android:layout_alignStart="@id/f2" />
+            <TextView android:textSize="22.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginTop="5.0dp" android:text="WiFi Maestro" android:layout_toRightOf="@id/wmaestrotitle" android:layout_alignParentTop="true" />
+            <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#000000" android:gravity="center_vertical" android:id="@id/freetextView" android:background="@drawable/betabg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginBottom="5.0dp" android:text="FREE" android:layout_toRightOf="@id/title" android:layout_alignBottom="@id/title" />
+            <TextView android:textSize="13.0dp" android:textColor="#eeeeee" android:id="@id/desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Manage your router like a Maestro!\nRun accurate unbiased speed test and control your WiFi router like never before." android:layout_below="@id/title" android:layout_marginEnd="50.0dp" android:layout_alignStart="@id/wmaestrotitle" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/f1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/desc" android:layout_marginStart="10.0dp">
+                <ImageView android:id="@id/imgf1" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/checkm" />
+                <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/txtf1" android:layout_width="wrap_content" android:layout_height="35.0dp" android:text="Internet Speed Test" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/f2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/f1" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true">
+                <ImageView android:id="@id/imgf2" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/checkm" />
+                <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/txtf2" android:layout_width="wrap_content" android:layout_height="35.0dp" android:text="Compare Two WiFi Channels" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/f3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/f2" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true">
+                <ImageView android:id="@id/imgf3" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/checkm" />
+                <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/txtf3" android:layout_width="wrap_content" android:layout_height="35.0dp" android:text="Who's Connected to WiFi" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/f4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/f3" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true">
+                <ImageView android:id="@id/imgf4" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/checkm" />
+                <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/txtf4" android:layout_width="wrap_content" android:layout_height="35.0dp" android:text="Access Router Settings" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/f44" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/f4" android:layout_marginStart="55.0dp">
+                <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/settingf1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓ Block strange devices" />
+                <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center" android:id="@id/settingf2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓ View default router password" />
+                <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:id="@id/settingf3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓ Change your WiFi channel,\n    Password, SSID &amp; Much More!" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/f44" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/goButton" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/getit2" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </ScrollView>
+    <ImageView android:id="@id/closeit" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_margin="2.0dp" android:src="@drawable/closeit" android:layout_alignTop="@id/scrollpro" android:layout_alignEnd="@id/scrollpro" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#0b0b0f" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ad_media" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" android:contentDescription="@null" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="start|top" android:background="#99000000" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12.0dp" android:text="Ad" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    <ImageView android:layout_gravity="end|top" android:id="@id/closeit" android:background="#99000000" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="10.0dp" android:src="@android:drawable/ic_menu_close_clear_cancel" android:contentDescription="Close" />
+</FrameLayout>

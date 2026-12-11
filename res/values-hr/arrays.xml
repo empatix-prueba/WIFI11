@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Upravo ste se povezali na mrežu koju još niste analizirali. Dodirnite za brzu provjeru.</item>
+        <item>Nepoznat WiFi — želite vidjeti kako stoji?</item>
+        <item>Izgleda kao nova mreža. 30 sekundi za AI analizu.</item>
+        <item>Novi WiFi, novi uvidi. Dodirnite za brzi pogled.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Kako je danas vaš WiFi? Provjerite na trenutak.</item>
+        <item>Vrijeme je za vašu dnevnu provjeru WiFi-ja.</item>
+        <item>Nova AI analiza vaše mreže udaljena je samo jedan dodir.</item>
+        <item>Brza provjera pulsa WiFi-ja — pogledajte što se događa oko vas.</item>
+        <item>30 sekundi da zavirite u zdravlje svog WiFi-ja.</item>
+        <item>Znatiželjni kako vam WiFi danas radi?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Bez oglasa, svi alati — po posebnoj cijeni.</item>
+        <item>Postani Premium jeftinije. Dodirni i otključaj sve.</item>
+        <item>Tvoj vremenski ograničeni popust je tu.</item>
+    </string-array>
+</resources>

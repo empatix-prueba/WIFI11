@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Вы только что подключились к сети, которую ещё не анализировали. Нажмите для быстрой проверки.</item>
+        <item>Незнакомый WiFi — хотите узнать, как он?</item>
+        <item>Похоже на новую сеть. 30 секунд для ИИ-анализа.</item>
+        <item>Новый WiFi, новые открытия. Нажмите, чтобы взглянуть.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Как сегодня ваш WiFi? Загляните на минутку.</item>
+        <item>Время для ежедневной проверки WiFi.</item>
+        <item>Новый ИИ-анализ вашей сети в одном касании.</item>
+        <item>Быстрая проверка пульса WiFi — посмотрите, что вокруг.</item>
+        <item>30 секунд, чтобы взглянуть на здоровье WiFi.</item>
+        <item>Любопытно, как ваш WiFi сегодня?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Без рекламы, все инструменты — по специальной цене.</item>
+        <item>Оформите Premium дешевле. Нажмите, чтобы открыть всё.</item>
+        <item>Ваша скидка с ограниченным сроком уже активна.</item>
+    </string-array>
+</resources>

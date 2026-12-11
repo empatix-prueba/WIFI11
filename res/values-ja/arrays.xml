@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>まだ分析していないネットワークに接続しました。タップで素早くチェック。</item>
+        <item>見慣れないWi-Fi — どんな状態か見てみますか?</item>
+        <item>新しいネットワークのようです。30秒でAI分析を。</item>
+        <item>新しいWi-Fi、新しい発見。タップしてさっと確認。</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>今日のWi-Fiはどう?ちょっと確認してみよう。</item>
+        <item>毎日のWi-Fiチェックインの時間です。</item>
+        <item>ネットワークの新しいAI分析がワンタップ先に。</item>
+        <item>Wi-Fiの状態をすばやくチェック — 周りで何が起きているか見てみよう。</item>
+        <item>30秒でWi-Fiの健康状態をチェック。</item>
+        <item>今日のWi-Fiの様子が気になりますか?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>広告なし、すべてのツール——特別価格で。</item>
+        <item>お得にプレミアムへ。タップしてすべて解放。</item>
+        <item>期間限定の割引を実施中。</item>
+    </string-array>
+</resources>

@@ -1,0 +1,25 @@
+.class interface abstract Lcom/google/firebase/iid/RequestDeduplicator$GetTokenRequest;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/firebase/iid/RequestDeduplicator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x608
+    name = "GetTokenRequest"
+.end annotation
+
+
+# virtual methods
+.method public abstract start()LF2/j;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LF2/j;"
+        }
+    .end annotation
+.end method

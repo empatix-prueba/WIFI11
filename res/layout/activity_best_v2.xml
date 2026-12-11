@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#202020" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:paddingTop="6.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/heroCardV2" android:background="@drawable/best_v2_card_rec" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                <abdelrahman.wifianalyzerpro.QualityRingView android:id="@id/heroRing" android:layout_width="104.0dp" android:layout_height="104.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                    <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#99ffffff" android:id="@id/heroTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:letterSpacing="0.06" />
+                    <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/heroChannel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#35f2a0" android:id="@id/heroQuality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" />
+                    <TextView android:textSize="12.0sp" android:textColor="#aaeeeeee" android:id="@id/heroReason" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yourCardV2" android:background="@drawable/best_v2_card_connected" android:padding="13.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <ImageView android:id="@id/yourIcon" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_section_connection" android:contentDescription="@string/bestV2ConnectedHere" android:layout_marginEnd="11.0dp" app:tint="#35f2a0" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#35f2a0" android:id="@id/yourTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:letterSpacing="0.05" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:ellipsize="end" android:id="@id/yourSsid" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+                    <TextView android:textSize="13.0sp" android:textColor="#cceeeeee" android:id="@id/yourLine" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" />
+                    <TextView android:textSize="12.0sp" android:textColor="#aaeeeeee" android:id="@id/yourAdvice" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <include layout="@layout/card_nn_best" />
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#99ffffff" android:id="@id/allChannelsHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="2.0dp" android:text="@string/bestV2AllChannels" android:layout_marginStart="6.0dp" android:letterSpacing="0.06" />
+            <LinearLayout android:orientation="vertical" android:id="@id/channelListContainer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffd800" android:gravity="center" android:id="@id/showAllToggle" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/bestV2ShowAll" />
+        </LinearLayout>
+    </ScrollView>
+    <com.github.mmin18.widget.RealtimeBlurView android:id="@id/bestBlurV2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:realtimeBlurRadius="3.0dp" app:realtimeOverlayColor="#33000000" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bestLimitedNoticeV2" android:background="@drawable/router_card_bg" android:paddingTop="11.0dp" android:paddingBottom="13.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12.0dp" android:layout_alignParentTop="true" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#8a93a0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/best_limited_title" android:letterSpacing="0.08" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/best_limited_quality" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffd800" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/best_limited_os" />
+        <TextView android:textSize="12.0sp" android:textColor="#b8ffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/best_limited_reason" />
+    </LinearLayout>
+</RelativeLayout>

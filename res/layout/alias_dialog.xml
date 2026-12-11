@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl" android:background="@drawable/viewbg" android:layout_width="300.0dp" android:layout_height="125.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_centerVertical="true">
+        <View android:id="@id/verticalLine" android:background="#ffc200" android:layout_width="1.0dp" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_alignTop="@id/roundedline" android:layout_alignBottom="@id/arrowedline" />
+        <View android:id="@id/roundedline" android:background="#ffc200" android:layout_width="10.0dp" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_toRightOf="@id/verticalLine" android:layout_alignParentTop="true" />
+        <View android:id="@id/squared1" android:background="#ffc200" android:layout_width="3.0dp" android:layout_height="3.0dp" android:layout_marginTop="9.0dp" android:layout_toRightOf="@id/roundedline" android:layout_alignParentTop="true" />
+        <TextView android:textSize="18.0dp" android:textColor="#ffc200" android:id="@id/aliaschname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:text="WiFiStation" android:layout_toRightOf="@id/squared1" android:layout_alignParentTop="true" />
+        <TextView android:textSize="14.0dp" android:textColor="#eeeeee" android:id="@id/aliaschmac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="c4:15:88:22:14:0f" android:layout_below="@id/aliaschname" android:layout_alignLeft="@id/aliaschname" />
+        <View android:id="@id/arrowedline" android:background="#ffc200" android:layout_width="20.0dp" android:layout_height="1.0dp" android:layout_marginTop="30.0dp" android:layout_toRightOf="@id/verticalLine" android:layout_below="@id/aliaschmac" />
+        <View android:id="@id/squared2" android:background="#ffc200" android:layout_width="3.0dp" android:layout_height="3.0dp" android:layout_marginTop="29.0dp" android:layout_toRightOf="@id/arrowedline" android:layout_below="@id/aliaschmac" />
+        <abdelrahman.wifianalyzerpro.ExtendedEditText android:textSize="18.0dp" android:textColor="#ffc200" android:textColorHint="#cccccc" android:id="@id/aliasET" android:background="@drawable/edittextstyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:hint="WiFiStationAlias" android:maxLength="18" android:layout_toRightOf="@id/squared2" android:layout_below="@id/aliaschmac" android:inputType="text" />
+    </RelativeLayout>
+    <ImageView android:id="@id/aliascloseit" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/aliasdone" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/aliasdelete" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginRight="2.0dp" android:src="@drawable/aliasdelete" android:layout_toLeftOf="@id/aliascloseit" android:layout_alignParentTop="true" />
+</RelativeLayout>

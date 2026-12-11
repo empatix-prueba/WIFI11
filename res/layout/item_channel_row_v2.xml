@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowRoot" android:paddingTop="9.0dp" android:paddingBottom="9.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/rowChannel" android:layout_width="46.0dp" android:layout_height="wrap_content" android:text="11" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="6.0dp" android:layout_marginEnd="10.0dp">
+        <abdelrahman.wifianalyzerpro.QualityBarView android:id="@id/rowBar" android:layout_width="match_parent" android:layout_height="7.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/rowBadge" android:background="@drawable/best_v2_chip_you" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bestV2YouChip" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" android:layout_marginEnd="6.0dp" />
+            <TextView android:textSize="11.0sp" android:textColor="#aaeeeeee" android:id="@id/rowSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="end" android:id="@id/rowScore" android:layout_width="46.0dp" android:layout_height="wrap_content" android:text="" />
+</LinearLayout>

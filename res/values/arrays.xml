@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>"You just joined a network you haven't analyzed yet. Tap to run a quick check."</item>
+        <item>Unfamiliar WiFi — want to see how it stacks up?</item>
+        <item>Looks like a new network. 30 seconds for an AI analysis.</item>
+        <item>Fresh WiFi, fresh insights. Tap to take a quick look.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>"How's your WiFi today? Take a moment to check."</item>
+        <item>Time for your daily WiFi check-in.</item>
+        <item>A fresh AI analysis of your network is one tap away.</item>
+        <item>"Quick WiFi pulse-check — see what's going on around you."</item>
+        <item>30 seconds to peek at your WiFi health.</item>
+        <item>Curious how your WiFi is doing today?</item>
+    </string-array>
+    <string-array name="markArray">
+        <item>-100</item>
+        <item>-90</item>
+        <item>-80</item>
+        <item>-70</item>
+        <item>-60</item>
+        <item>-50</item>
+        <item>-40</item>
+        <item>-30</item>
+        <item>-20</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>No ads, every tool — at a special price.</item>
+        <item>Go Premium for less. Tap to unlock everything.</item>
+        <item>Your limited-time discount is live.</item>
+    </string-array>
+</resources>

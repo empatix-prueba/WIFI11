@@ -1,0 +1,46 @@
+.class public Lcom/google/ads/consent/ConsentInformation$ServerResponse;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/ads/consent/ConsentInformation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xc
+    name = "ServerResponse"
+.end annotation
+
+
+# instance fields
+.field adNetworkLookupResponses:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/google/ads/consent/ConsentInformation$AdNetworkLookupResponse;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Lt3/c;
+        value = "ad_network_ids"
+    .end annotation
+.end field
+
+.field companies:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/google/ads/consent/AdProvider;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field isRequestLocationInEeaOrUnknown:Ljava/lang/Boolean;
+    .annotation runtime Lt3/c;
+        value = "is_request_in_eea_or_unknown"
+    .end annotation
+.end field

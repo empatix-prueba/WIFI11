@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#40000000" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/crlayoutsettings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_centerInParent="true">
+        <RelativeLayout android:id="@id/rl" android:background="@drawable/viewbg" android:layout_width="match_parent" android:layout_height="700.0dp">
+            <TextView android:textSize="22.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/routersett" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+            <RelativeLayout android:id="@id/centerrl" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_marginTop="55.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="5.0dp">
+                <RelativeLayout android:gravity="center_vertical" android:id="@id/calculatingR" android:background="@drawable/backgroundxml" android:padding="15.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                    <RelativeLayout android:gravity="center_horizontal" android:id="@id/calculatingTitleR" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ProgressBar android:id="@id/progressBar2R" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" style="?android:progressBarStyle" />
+                    </RelativeLayout>
+                    <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center_horizontal" android:id="@id/calculatingDescR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/calculatingDesc" android:layout_below="@id/calculatingTitleR" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="center_vertical" android:id="@id/failedR" android:background="@drawable/backgroundxml" android:padding="15.0dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#eeeeee" android:gravity="center_horizontal" android:id="@id/failedDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/faildtoload" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <WebView android:id="@id/webView" android:background="#202020" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <ImageView android:id="@id/closeit" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_margin="2.0dp" android:src="@drawable/closeit" android:layout_alignTop="@id/crlayoutsettings" android:layout_alignRight="@id/crlayoutsettings" />
+</RelativeLayout>

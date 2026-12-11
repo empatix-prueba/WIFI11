@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#202020" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/line2" android:background="#ffffc81b" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/topRl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/line2">
+        <ImageView android:id="@id/routerHeroImage" android:background="#1b1d22" android:layout_width="match_parent" android:layout_height="175.0dp" android:src="@drawable/ic_router_illustration" android:scaleType="fitCenter" android:layout_alignParentTop="true" android:contentDescription="@null" />
+        <LinearLayout android:orientation="vertical" android:background="#1b1d22" android:paddingLeft="20.0dp" android:paddingTop="11.0dp" android:paddingRight="20.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/routerHeroImage">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffffff" android:ellipsize="end" android:id="@id/routerArticleTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:shadowColor="#000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="6.0" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffc81b" android:id="@id/routerArticleTagline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:text="@string/routerSheetTagline" android:shadowColor="#000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="6.0" android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/closeit" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="6.0dp" android:src="@drawable/closeit" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_alignParentTop="true" android:contentDescription="@android:string/cancel" android:layout_alignParentEnd="true" />
+    <ScrollView android:scrollbarSize="5.0dp" android:scrollbarThumbVertical="@color/colorAccent" android:id="@id/routerScroll" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topRl" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="28.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+            <TextView android:textSize="15.0sp" android:textColor="#e6e8eb" android:textColorLink="#5b8def" android:id="@id/routerArticleBodyTop" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+            <FrameLayout android:id="@id/routerAdContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" />
+            <TextView android:textSize="15.0sp" android:textColor="#e6e8eb" android:textColorLink="#5b8def" android:id="@id/routerArticleBodyBottom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/routerLoadingState" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topRl">
+        <ProgressBar android:layout_width="38.0dp" android:layout_height="38.0dp" android:indeterminate="true" android:indeterminateTint="@color/colorAccent" />
+        <TextView android:textSize="14.0sp" android:textColor="#aab0b6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/routerArticlePreparing" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/routerErrorState" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/topRl" android:paddingStart="32.0dp" android:paddingEnd="32.0dp">
+        <TextView android:textSize="15.0sp" android:textColor="#ccd0d4" android:gravity="center" android:id="@id/routerErrorText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/routerArticleError" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffc200" android:id="@id/routerRetryButton" android:background="@drawable/sheet_btn_outline" android:paddingTop="9.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/routerArticleRetry" android:paddingStart="22.0dp" android:paddingEnd="22.0dp" />
+    </LinearLayout>
+</RelativeLayout>

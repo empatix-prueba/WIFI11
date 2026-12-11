@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="432.0dp" android:width="432.0dp" android:viewportWidth="432.0" android:viewportHeight="432.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group android:name="_R_G" android:scaleX="1.0" android:scaleY="1.0" android:translateX="10.0" android:translateY="10.0">
+        <path android:fillColor="#ff000000" android:pathData="m422,339 l-78,-60c-3,-3 -7,-4 -7,-4 -7,-2 -19,2 -30,11l-69,-70 2,-8a20,20 0,1 0,-13 18l69,71c-8,9 -12,19 -12,28l2,7 4,5 2,4 3,4a840,840 0,0 0,12 16l5,6 4,6 5,7 5,7 5,6 4,7 5,6 4,5 3,5 4,5 2,3 2,3h4l-68,-94 6,1c7,0 17,-3 30,-15 11,-10 17,-22 17,-32v-4l78,60v-4ZM220,225a17,17 0,1 1,0 -35,17 17,0 0,1 0,35ZM230,225c2,-2 5,-4 6,-7l69,70 1,1 9,9v4l-3,3 -2,1 -2,-1 -9,-10 -1,-1 -68,-69ZM327,318c-19,17 -32,16 -37,14l-4,-4 -1,-4v-2l4,-13 8,-12 9,10 4,2 4,-2 3,-3c2,-2 2,-6 0,-8l-9,-9c13,-11 26,-14 32,-9a9,9 0,0 1,2 4l1,5c0,9 -6,22 -16,31Z" />
+        <path android:fillColor="#fff" android:pathData="m315,302 l-3,3 -2,1 -2,-1 -9,-10 -1,-1 -68,-69c2,-2 5,-4 6,-7l69,70 1,1 9,9v4Z" />
+        <path android:fillColor="@drawable/$animatedloading__1" android:pathData="M343,287c0,9 -6,22 -16,31 -19,17 -32,16 -37,14l-4,-4 -1,-4v-2l4,-13 8,-12 9,10 4,2 4,-2 3,-3c2,-2 2,-6 0,-8l-9,-9c13,-11 26,-14 32,-9a9,9 0,0 1,2 4l1,5Z" />
+        <path android:fillColor="@drawable/$animatedloading__2" android:pathData="M237,208a17,17 0,1 1,-34 0,17 17,0 0,1 34,0Z" />
+        <path android:fillColor="@drawable/$animatedloading__3" android:pathData="M422,343v84h-63l-68,-94 6,1c7,0 17,-3 30,-15 11,-10 17,-22 17,-32v-4l78,60Z" />
+        <path android:name="a3" android:fillColor="@drawable/$animatedloading__4" android:pathData="M81,252v-1a144,144 0,0 1,87 -183h2l1,2 5,15 -15,6c-20,10 -46,30 -61,65 -18,43 -2,89 -2,89l-15,6 -2,1ZM355,427" android:strokeAlpha="1.0" android:fillAlpha="1.0" />
+        <path android:name="a2" android:fillColor="@drawable/$animatedloading__5" android:pathData="M117,239a106,106 0,0 1,38 -119l28,-16v2l6,15s-19,6 -34,21c-8,7 -15,16 -19,27 -14,35 -2,63 -2,63l-15,6 -2,1ZM81,252" android:strokeAlpha="1.0" android:fillAlpha="1.0" />
+        <path android:name="a1" android:fillColor="@drawable/$animatedloading__6" android:pathData="M154,226h-1a68,68 0,0 1,15 -66c12,-14 27,-19 27,-20l1,2 6,14a50,50 0,0 0,-35 45c0,11 2,20 2,20l-14,4 -1,1ZM161,173Z" android:strokeAlpha="1.0" android:fillAlpha="1.0" />
+    </group>
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/gate_v2_bg" android:paddingLeft="18.0dp" android:paddingTop="16.0dp" android:paddingRight="18.0dp" android:paddingBottom="14.0dp" android:layout_width="300.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffc200" android:ellipsize="end" android:id="@id/gateTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gateTitleGeneric" android:maxLines="2" android:layout_alignParentTop="true" android:lineSpacingMultiplier="0.96" android:fontFamily="sans-serif-medium" />
+    <LinearLayout android:orientation="vertical" android:id="@id/gateBenefits" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:layout_below="@id/gateTitle">
+        <TextView android:textSize="12.5sp" android:textColor="#e6e8eb" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gateBenefit1" />
+        <TextView android:textSize="12.5sp" android:textColor="#e6e8eb" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gateBenefit2" />
+        <TextView android:textSize="12.5sp" android:textColor="#e6e8eb" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gateBenefit3" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/gateCta" android:background="@drawable/light_button" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="14.0dp" android:layout_below="@id/gateBenefits">
+        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_lock_premium" android:contentDescription="@null" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#000000" android:id="@id/gateCtaText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gateCtaUnlock" />
+    </LinearLayout>
+    <TextView android:textSize="10.5sp" android:textColor="#99a0aa" android:gravity="center" android:id="@id/gateTrust" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:text="@string/gateTrust" android:layout_below="@id/gateCta" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/onbackrec" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/line2" android:background="#ffffc81b" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentTop="true" />
+    <TextView android:textSize="21.0dp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/onBackTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:text="@string/doyouwantexit" android:layout_below="@id/line2" />
+    <FrameLayout android:id="@id/onBackAdContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/onBackTitle" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/buttonsLL" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:weightSum="2.0" android:layout_below="@id/onBackAdContainer">
+        <Button android:textSize="24.0dp" android:textStyle="bold" android:textColor="#a3a3a3" android:id="@id/cancel_button" android:background="@drawable/garyedbutton" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_margin="10.0dp" android:text="@string/cancel" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:textSize="24.0dp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/exit_button" android:background="@drawable/redbutton" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_margin="10.0dp" android:text="@string/exit" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,72 @@
+.class public abstract Lcom/google/android/gms/internal/ads/zi;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lcom/google/android/gms/internal/ads/zi;
+
+.field public static final b:Lcom/google/android/gms/internal/ads/zi;
+
+.field public static final c:Lcom/google/android/gms/internal/ads/zi;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/wi;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/wi;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/google/android/gms/internal/ads/zi;->a:Lcom/google/android/gms/internal/ads/zi;
+
+    .line 7
+    .line 8
+    new-instance v0, Lcom/google/android/gms/internal/ads/xi;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/xi;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lcom/google/android/gms/internal/ads/zi;->b:Lcom/google/android/gms/internal/ads/zi;
+
+    .line 14
+    .line 15
+    new-instance v0, Lcom/google/android/gms/internal/ads/yi;
+
+    .line 16
+    .line 17
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/yi;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    sput-object v0, Lcom/google/android/gms/internal/ads/zi;->c:Lcom/google/android/gms/internal/ads/zi;
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+.end method

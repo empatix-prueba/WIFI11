@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Anda baru bergabung ke jaringan yang belum dianalisis. Ketuk untuk pemeriksaan cepat.</item>
+        <item>WiFi asing — ingin tahu seperti apa kualitasnya?</item>
+        <item>Sepertinya jaringan baru. 30 detik untuk analisis AI.</item>
+        <item>WiFi baru, wawasan baru. Ketuk untuk melihat sekilas.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Bagaimana WiFi Anda hari ini? Luangkan waktu untuk memeriksa.</item>
+        <item>Waktunya pemeriksaan WiFi harian Anda.</item>
+        <item>Analisis AI baru untuk jaringan Anda hanya satu ketukan.</item>
+        <item>Pemeriksaan WiFi cepat — lihat apa yang terjadi di sekitar Anda.</item>
+        <item>30 detik untuk mengintip kesehatan WiFi Anda.</item>
+        <item>Penasaran bagaimana kondisi WiFi Anda hari ini?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Tanpa iklan, semua alat — dengan harga spesial.</item>
+        <item>Dapatkan Premium lebih hemat. Ketuk untuk membuka semuanya.</item>
+        <item>Diskon waktu terbatas Anda telah aktif.</item>
+    </string-array>
+</resources>

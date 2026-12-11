@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Du har lige tilsluttet dig et netværk, du ikke har analyseret endnu. Tryk for et hurtigt tjek.</item>
+        <item>Ukendt WiFi — vil du se hvordan det klarer sig?</item>
+        <item>Det ligner et nyt netværk. 30 sekunder til en AI-analyse.</item>
+        <item>Ny WiFi, nye indsigter. Tryk for et hurtigt kig.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Hvordan har din WiFi det i dag? Tjek lige.</item>
+        <item>Tid til din daglige WiFi-tjek.</item>
+        <item>En frisk AI-analyse af dit netværk er kun et tryk væk.</item>
+        <item>Hurtigt WiFi-puls-tjek — se hvad der sker omkring dig.</item>
+        <item>30 sekunder til at kigge på din WiFi-sundhed.</item>
+        <item>Nysgerrig efter hvordan din WiFi har det i dag?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Ingen reklamer, alle værktøjer — til særpris.</item>
+        <item>Få Premium for mindre. Tryk for at låse alt op.</item>
+        <item>Din tidsbegrænsede rabat er klar.</item>
+    </string-array>
+</resources>

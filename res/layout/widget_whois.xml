@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/widgetRoot" android:background="@drawable/widget_bg" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@mipmap/ic_launcher_new" android:contentDescription="@null" />
+        <TextView android:textSize="11.0sp" android:textColor="#80ffffff" android:gravity="end" android:id="@id/whoisWidgetUpdated" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Updated 14:32" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <ImageView android:id="@id/whoisWidgetIcon" android:background="@drawable/iconbg" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_dev_device" android:tint="#00c1c1" android:contentDescription="@null" />
+        <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/whoisWidgetCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5" android:fontFamily="sans-serif-medium" android:layout_marginStart="14.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="13.0sp" android:textColor="#9aa0b8" android:ellipsize="end" android:id="@id/whoisWidgetLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:text="devices on your network" android:maxLines="1" />
+    <TextView android:textSize="13.0sp" android:textColor="#3ddc84" android:ellipsize="end" android:id="@id/whoisWidgetStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="All recognized" android:maxLines="1" android:fontFamily="sans-serif-medium" />
+</LinearLayout>

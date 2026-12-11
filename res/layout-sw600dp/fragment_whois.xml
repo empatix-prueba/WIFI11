@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#0e1013" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#0e1013" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="0.55">
+        <LinearLayout android:orientation="vertical" android:id="@id/whoisHeaderBox" android:background="#14161f" android:paddingTop="16.0dp" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/whoisHeroIcon" android:background="@drawable/iconbg" android:padding="10.0dp" android:layout_width="46.0dp" android:layout_height="46.0dp" android:src="@drawable/ic_dev_device" android:tint="#00c1c1" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                    <TextView android:textSize="25.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/whoisCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:fontFamily="sans-serif-medium" />
+                    <TextView android:textSize="13.0sp" android:textColor="#9aa0b8" android:id="@id/whoisSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/whoisTabSubtitle" />
+                </LinearLayout>
+                <ImageView android:id="@id/whoisAlertToggle" android:background="@drawable/whois_bell_off_bg" android:padding="9.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_ai_reminder_bell" android:tint="#7a8195" android:contentDescription="@string/newDeviceAlertsToggleDesc" android:layout_marginEnd="9.0dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/whoisRefreshBtn" android:background="@drawable/whois_refresh_pill" android:paddingTop="9.0dp" android:paddingBottom="9.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="16.0dp">
+                    <ImageView android:id="@id/whoisRefreshIcon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_ai_refresh" android:tint="#00e0e0" android:layout_marginEnd="7.0dp" />
+                    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#00e0e0" android:id="@id/whoisRefreshLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/whoisTabRefresh" android:fontFamily="sans-serif-medium" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="#00c1c1" android:gravity="center_vertical" android:id="@id/whoisStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/whoisTabScanning" android:drawablePadding="7.0dp" />
+            <TextView android:textSize="11.5sp" android:textColor="#6b7280" android:id="@id/whoisMeterInfo" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/whoisTabFreePlanLine" />
+            <ProgressBar android:id="@id/whoisProgress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="3.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="0.0dp" android:indeterminate="true" android:indeterminateTint="#00c1c1" style="?android:progressBarStyleHorizontal" />
+            <View android:visibility="visible" android:layout_width="match_parent" android:layout_height="10.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/whoisNewDeviceCard" android:background="@drawable/widget_bg" android:padding="14.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/whoisHeaderBox" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/whois_alert_icon_bg" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_ai_reminder_bell" android:tint="#00e0e0" android:layout_marginEnd="12.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/whoisNewDevTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/newDeviceCardTitleOne" android:fontFamily="sans-serif-medium" />
+                    <TextView android:textSize="12.0sp" android:textColor="#aaffffff" android:ellipsize="end" android:id="@id/whoisNewDevBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="3" />
+                </LinearLayout>
+                <TextView android:textSize="15.0sp" android:textColor="#77ffffff" android:layout_gravity="top" android:id="@id/whoisNewDevDismiss" android:padding="6.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✕" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/whoisNewDevCta" android:background="@drawable/whois_cta_filled" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="14.0dp" android:text="@string/newDeviceCardCtaFree" android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+        <ListView android:id="@id/whoisList" android:paddingBottom="96.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:dividerHeight="0.0dp" android:layout_below="@id/whoisNewDeviceCard" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/whoisEmpty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="64.0dp" android:layout_below="@id/whoisHeaderBox" android:layout_centerHorizontal="true" android:paddingStart="40.0dp" android:paddingEnd="40.0dp">
+            <ProgressBar android:id="@id/whoisEmptySpinner" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+            <ImageView android:id="@id/whoisEmptyIcon" android:visibility="gone" android:layout_width="58.0dp" android:layout_height="58.0dp" android:src="@drawable/ic_whois_wifi_off" android:tint="#5b6473" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#e4e7f0" android:gravity="center" android:id="@id/whoisEmptyTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/qsTileWifiNotConnected" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="13.5sp" android:textColor="#9aa0b8" android:gravity="center" android:id="@id/whoisEmptyDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:text="@string/whoisTabScanning" />
+            <TextView android:textSize="13.5sp" android:textStyle="bold" android:textColor="#00e0e0" android:id="@id/whoisEmptyAction" android:background="@drawable/whois_refresh_pill" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/whoisNoWifiAction" android:fontFamily="sans-serif-medium" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="#1e2230" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/whoisDetailPane" android:background="#0e1013" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="0.45">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="32.0dp" android:paddingEnd="32.0dp">
+            <ImageView android:layout_width="54.0dp" android:layout_height="54.0dp" android:src="@drawable/ic_dev_device" android:tint="#3c4152" />
+            <TextView android:textSize="14.0sp" android:textColor="#6b7280" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/whoisDetailEmptyHint" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

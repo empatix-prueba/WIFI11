@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Właśnie połączyłeś się z siecią, której jeszcze nie analizowałeś. Stuknij, aby szybko sprawdzić.</item>
+        <item>Nieznane WiFi — chcesz zobaczyć, jak wypada?</item>
+        <item>Wygląda na nową sieć. 30 sekund na analizę AI.</item>
+        <item>Nowe WiFi, nowe wnioski. Stuknij, aby zerknąć.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Jak twoje WiFi dziś? Zajrzyj na chwilę.</item>
+        <item>Czas na codzienną kontrolę WiFi.</item>
+        <item>Nowa analiza AI twojej sieci jest na jedno dotknięcie.</item>
+        <item>Szybkie sprawdzenie pulsu WiFi — zobacz, co dzieje się wokół.</item>
+        <item>30 sekund, by zerknąć na zdrowie twojego WiFi.</item>
+        <item>Ciekawe, jak twoje WiFi dziś sobie radzi?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Bez reklam, wszystkie narzędzia — w specjalnej cenie.</item>
+        <item>Przejdź na Premium taniej. Dotknij, aby odblokować wszystko.</item>
+        <item>Twoja zniżka ograniczona czasowo jest już dostępna.</item>
+    </string-array>
+</resources>

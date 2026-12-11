@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/widgetRoot" android:background="@drawable/widget_bg" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@mipmap/ic_launcher_new" android:contentDescription="@null" />
+        <TextView android:textSize="11.0sp" android:textColor="#80ffffff" android:gravity="end" android:id="@id/widgetUpdated" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Updated 14:32" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <ImageView android:id="@id/widgetSignal" android:layout_width="62.0dp" android:layout_height="35.0dp" android:src="@drawable/widget_signal_preview" android:scaleType="fitCenter" android:contentDescription="@null" />
+        <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#3ddc84" android:id="@id/widgetValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-58 dBm" android:fontFamily="sans-serif-medium" android:layout_marginStart="14.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="#2dd4bf" android:gravity="center" android:id="@id/widgetBand" android:background="@drawable/widget_chip_bg" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="62.0dp" android:layout_height="wrap_content" android:text="5 GHz" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="14.0sp" android:textColor="#e6ffffff" android:ellipsize="end" android:id="@id/widgetSsid" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My Network" android:maxLines="1" android:layout_marginStart="14.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="#4fb6e6" android:id="@id/widgetChannel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Channel 6" />
+        <TextView android:textSize="12.0sp" android:textColor="#99ffffff" android:id="@id/widgetSep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="·" android:layout_marginStart="7.0dp" android:layout_marginEnd="7.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffc400" android:id="@id/widgetDetail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="144 Mbps" />
+    </LinearLayout>
+</LinearLayout>

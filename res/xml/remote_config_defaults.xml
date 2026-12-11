@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>safePermissionFlow</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>bandSwitcherV2</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>bestChannelsV2</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>whoisFreeTab</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>whoisPrewarm</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>permPermissionExp</key>
+        <value>0</value>
+    </entry>
+</defaultsMap>

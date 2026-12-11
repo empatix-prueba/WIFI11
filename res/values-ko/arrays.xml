@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>아직 분석하지 않은 네트워크에 접속했습니다. 탭하여 빠르게 확인하세요.</item>
+        <item>낯선 WiFi — 상태가 궁금하신가요?</item>
+        <item>새 네트워크인 것 같네요. 30초 AI 분석으로.</item>
+        <item>새 WiFi, 새 인사이트. 탭해서 확인하세요.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>오늘 WiFi 상태는 어떠세요? 잠깐 확인해 보세요.</item>
+        <item>매일 WiFi 체크인 시간입니다.</item>
+        <item>네트워크의 새로운 AI 분석이 한 번의 탭으로 가능합니다.</item>
+        <item>빠른 WiFi 펄스 체크 — 주변에서 무슨 일이 일어나는지 확인하세요.</item>
+        <item>30초 만에 WiFi 건강 상태를 살펴보세요.</item>
+        <item>오늘 WiFi가 어떻게 작동하는지 궁금하신가요?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>광고 없이, 모든 도구 — 특별가로.</item>
+        <item>더 저렴하게 프리미엄으로. 탭하여 모두 잠금 해제.</item>
+        <item>기간 한정 할인이 시작됐어요.</item>
+    </string-array>
+</resources>

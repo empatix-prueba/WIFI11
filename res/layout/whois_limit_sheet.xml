@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/whois_sheet_bg" android:paddingTop="12.0dp" android:paddingBottom="22.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="22.0dp" android:paddingEnd="22.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/whois_grabber" android:layout_width="38.0dp" android:layout_height="4.0dp" android:layout_marginBottom="18.0dp" />
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@drawable/ic_lock_premium" android:tint="#ffc200" />
+    <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/whoisLimitTitle" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="13.5sp" android:textColor="#9aa0b8" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/whoisLimitBody" android:lineSpacingExtra="2.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffc200" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓" android:layout_marginEnd="12.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="#e0e4ec" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/whoisLimitB1" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffc200" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓" android:layout_marginEnd="12.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="#e0e4ec" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/whoisLimitB2" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffc200" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✓" android:layout_marginEnd="12.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="#e0e4ec" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/whoisLimitB3" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="15.5sp" android:textStyle="bold" android:textColor="#1a1300" android:gravity="center" android:id="@id/whoisLimitCta" android:background="@drawable/whois_cta_bg" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="22.0dp" android:text="@string/whoisLimitCta" android:textAllCaps="false" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="13.5sp" android:textColor="#6b7280" android:gravity="center" android:id="@id/whoisLimitLater" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/whoisLimitLater" />
+</LinearLayout>

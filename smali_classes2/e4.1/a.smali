@@ -1,0 +1,37 @@
+.class public abstract Le4/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ls5/c;
+.implements LZ3/c;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public d()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final e(J)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

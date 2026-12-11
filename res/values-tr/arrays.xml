@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Az önce henüz analiz etmediğin bir ağa bağlandın. Hızlı kontrol için dokun.</item>
+        <item>Tanıdık olmayan WiFi — nasıl olduğunu görmek ister misin?</item>
+        <item>Yeni bir ağ gibi görünüyor. AI analizi 30 saniyenizi alır.</item>
+        <item>Yeni WiFi, yeni içgörüler. Bir bakış için dokun.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>"Bugün WiFi'in nasıl? Bir bakıver."</item>
+        <item>Günlük WiFi kontrolü zamanı.</item>
+        <item>Ağının yeni bir yapay zekâ analizi bir dokunuş uzakta.</item>
+        <item>Hızlı WiFi nabız kontrolü — etrafında neler oluyor gör.</item>
+        <item>WiFi sağlığına bakmak için 30 saniye.</item>
+        <item>WiFi bugün nasıl gidiyor, merak ediyor musun?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Reklamsız, tüm araçlar — özel fiyata.</item>
+        <item>Daha ucuza Premium ol. Her şeyi açmak için dokun.</item>
+        <item>Süresi sınırlı indirimin başladı.</item>
+    </string-array>
+</resources>

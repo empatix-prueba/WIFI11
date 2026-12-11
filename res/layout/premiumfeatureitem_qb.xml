@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/featerbtn" android:layout_width="116.0dp" android:layout_height="96.0dp" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/featureIcon" android:padding="7.0dp" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginTop="9.0dp" android:src="@drawable/prostetho" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="11.0dp" android:textColor="#ffc200" android:ellipsize="end" android:gravity="center" android:id="@id/featureTitle" android:paddingBottom="2.0dp" android:layout_width="110.0dp" android:layout_height="wrap_content" android:text="@string/diagnosticsTitle" android:maxLines="1" android:layout_below="@id/featureIcon" android:layout_centerHorizontal="true" />
+</RelativeLayout>

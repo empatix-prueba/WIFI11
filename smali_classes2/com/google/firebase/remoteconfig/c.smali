@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/google/firebase/remoteconfig/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LF2/b;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/firebase/remoteconfig/c;->a:Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final then(LF2/j;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/firebase/remoteconfig/c;->a:Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;
+
+    invoke-static {v0, p1}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;->b(Lcom/google/firebase/remoteconfig/FirebaseRemoteConfig;LF2/j;)Z
+
+    move-result p1
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    return-object p1
+.end method

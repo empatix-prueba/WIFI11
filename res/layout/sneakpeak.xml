@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.github.mmin18.widget.RealtimeBlurView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="1.0dp" android:layout_marginBottom="1.0dp" app:realtimeBlurRadius="5.0dp" app:realtimeOverlayColor="#8000" />
+    <RelativeLayout android:id="@id/go_premiumll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <FrameLayout android:id="@id/gateCardWrapper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <RelativeLayout android:id="@id/go_premium_square" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <include layout="@layout/go_premium_square" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/gateV2Card" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <include layout="@layout/go_premium_square_v2" />
+            </RelativeLayout>
+        </FrameLayout>
+        <RelativeLayout android:id="@id/rewardOption" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/gateCardWrapper" android:layout_centerHorizontal="true">
+            <include layout="@layout/watch_ad_rec" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

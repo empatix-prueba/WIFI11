@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>您刚连接到一个尚未分析过的网络。点击进行快速检查。</item>
+        <item>陌生的 WiFi — 想看看它表现如何吗？</item>
+        <item>看起来是个新网络。30 秒完成一次 AI 分析。</item>
+        <item>新 WiFi，新洞察。点击快速查看。</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>您今天的 WiFi 怎么样？花点时间查看一下。</item>
+        <item>又到了每日 WiFi 检查的时间。</item>
+        <item>轻点一下即可对您的网络进行新的 AI 分析。</item>
+        <item>快速 WiFi 体检 — 看看您周围的情况。</item>
+        <item>30 秒查看您的 WiFi 健康状况。</item>
+        <item>想知道您的 WiFi 今天表现如何吗？</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>无广告，全部工具 — 特价优惠。</item>
+        <item>以更低价格升级 Premium。点击解锁全部功能。</item>
+        <item>您的限时折扣已开始。</item>
+    </string-array>
+</resources>

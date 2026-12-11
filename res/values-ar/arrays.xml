@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>لقد انضممت للتو إلى شبكة لم تحللها بعد. اضغط لإجراء فحص سريع.</item>
+        <item>واي فاي غير مألوف — هل تريد معرفة جودته؟</item>
+        <item>تبدو شبكة جديدة. 30 ثانية لتحليل ذكي.</item>
+        <item>شبكة جديدة، رؤى جديدة. اضغط للاطلاع.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>كيف حال الواي فاي اليوم؟ خذ لحظة للتحقق.</item>
+        <item>حان وقت فحصك اليومي للواي فاي.</item>
+        <item>تحليل ذكي جديد لشبكتك على بُعد ضغطة.</item>
+        <item>فحص سريع لنبض الواي فاي — اطّلع على ما يجري حولك.</item>
+        <item>30 ثانية لإلقاء نظرة على حالة الواي فاي.</item>
+        <item>تريد معرفة كيف يعمل الواي فاي اليوم؟</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>بدون إعلانات، وكل الأدوات — بسعر خاص.</item>
+        <item>احصل على Premium بسعر أقل. اضغط لتفتح كل شيء.</item>
+        <item>خصمك محدود المدة متاح الآن.</item>
+    </string-array>
+</resources>

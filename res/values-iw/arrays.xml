@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>התחברת זה עתה לרשת שעדיין לא ניתחת. הקש לבדיקה מהירה.</item>
+        <item>WiFi לא מוכר — רוצה לראות איך הוא?</item>
+        <item>נראה כמו רשת חדשה. 30 שניות לניתוח AI.</item>
+        <item>WiFi חדש, תובנות חדשות. הקש להצצה מהירה.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>איך ה-WiFi שלך היום? קח רגע לבדוק.</item>
+        <item>הגיע הזמן לבדיקת ה-WiFi היומית שלך.</item>
+        <item>ניתוח AI חדש של הרשת שלך במרחק נגיעה.</item>
+        <item>בדיקת דופק מהירה של ה-WiFi — ראה מה קורה סביבך.</item>
+        <item>30 שניות להציץ בבריאות ה-WiFi שלך.</item>
+        <item>סקרן לראות איך ה-WiFi שלך היום?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>בלי פרסומות, כל הכלים — במחיר מיוחד.</item>
+        <item>שדרגו ל-Premium בפחות. הקישו לפתיחת הכול.</item>
+        <item>ההנחה המוגבלת בזמן שלך פעילה.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Épp egy még nem elemzett hálózathoz csatlakozott. Koppintson egy gyors ellenőrzéshez.</item>
+        <item>Ismeretlen WiFi — kíváncsi, hogyan teljesít?</item>
+        <item>Úgy tűnik, ez egy új hálózat. 30 másodperc egy AI-elemzéshez.</item>
+        <item>Új WiFi, új felismerések. Koppintson egy gyors pillantásért.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Milyen ma a WiFi-je? Szánjon rá egy percet, hogy ellenőrizze.</item>
+        <item>Itt az idő a napi WiFi-ellenőrzésre.</item>
+        <item>A hálózata új AI-elemzése egyetlen koppintásra van.</item>
+        <item>Gyors WiFi-ellenőrzés — nézze meg, mi történik Ön körül.</item>
+        <item>30 másodperc, hogy belepillantson a WiFi állapotába.</item>
+        <item>Kíváncsi, hogy áll ma a WiFi-je?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Nincs reklám, minden funkció — különleges áron.</item>
+        <item>Váltson Premiumra kevesebbért. Koppintson, és oldjon fel mindent.</item>
+        <item>Az időben korlátozott kedvezménye elérhető.</item>
+    </string-array>
+</resources>

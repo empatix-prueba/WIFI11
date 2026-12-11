@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#00101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#10101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#20101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#30101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#50101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <padding android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+            <solid android:color="#70101010" />
+            <corners android:radius="6.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <gradient android:startColor="#bfffc200" android:endColor="#bf00c1c1" android:angle="270.0" android:type="linear" />
+            <size android:height="2.0dp" android:width="2.0dp" />
+        </shape>
+    </item>
+    <item android:left="2.0dp" android:top="2.0dp" android:right="2.0dp" android:bottom="2.0dp">
+        <shape android:shape="oval">
+            <solid android:color="#070728" />
+        </shape>
+    </item>
+</layer-list>

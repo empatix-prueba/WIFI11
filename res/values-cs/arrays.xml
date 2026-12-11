@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Právě jste se připojili k síti, kterou jste ještě neanalyzovali. Klepněte pro rychlou kontrolu.</item>
+        <item>Neznámá WiFi — chcete vědět, jak si stojí?</item>
+        <item>Vypadá jako nová síť. 30 sekund pro AI analýzu.</item>
+        <item>Nová WiFi, nové poznatky. Klepněte pro rychlý pohled.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Jak se má dnes vaše WiFi? Pojďte zkontrolovat.</item>
+        <item>Čas na denní kontrolu WiFi.</item>
+        <item>Nová AI analýza vaší sítě je na jedno klepnutí.</item>
+        <item>Rychlá kontrola pulzu WiFi — podívejte se, co se kolem děje.</item>
+        <item>30 sekund stačí, abyste se podívali na zdraví své WiFi.</item>
+        <item>Zvědaví, jak se daří vaší WiFi?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Bez reklam, všechny nástroje — za speciální cenu.</item>
+        <item>Pořiďte Premium levněji. Klepnutím odemknete vše.</item>
+        <item>Vaše časově omezená sleva právě běží.</item>
+    </string-array>
+</resources>

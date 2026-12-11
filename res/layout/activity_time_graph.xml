@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#202020" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.jjoe64.graphview.GraphView android:id="@id/graph" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5.0dp" />
+    <ImageView android:id="@id/refresh" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginTop="40.0dp" android:src="@drawable/refresh" android:layout_alignParentTop="true" android:layout_marginStart="20.0dp" android:layout_alignParentStart="true" />
+    <RelativeLayout android:id="@id/scanThrottleCard" android:background="@drawable/scan_throttle_card_bg" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:layout_alignParentBottom="true" android:paddingStart="14.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" android:elevation="4.0dp">
+        <ImageView android:id="@id/scanThrottleCardDismiss" android:background="?android:selectableItemBackgroundBorderless" android:padding="4.0dp" android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/closeit" android:layout_alignParentTop="true" android:alpha="0.65" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="13.0dp" android:textColor="#eeeeee" android:id="@id/scanThrottleCardText" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.25" android:layout_toStartOf="@id/scanThrottleCardDismiss" />
+    </RelativeLayout>
+</RelativeLayout>

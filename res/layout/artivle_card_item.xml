@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/articleCard" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="25.0dp" app:cardCornerRadius="10.0dp" app:cardUseCompatPadding="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="#151515" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/cardImage" android:layout_width="match_parent" android:layout_height="170.0dp" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+        <TextView android:textSize="18.0dp" android:textColor="#eeeeee" android:ellipsize="end" android:gravity="center|top" android:id="@id/title" android:background="@drawable/blacktotransgrad" android:paddingLeft="10.0dp" android:paddingTop="2.0dp" android:paddingRight="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:shadowColor="#fff" android:shadowDx="1.0" android:shadowDy="1.0" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

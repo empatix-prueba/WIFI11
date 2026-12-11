@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Du hast dich gerade mit einem Netzwerk verbunden, das du noch nicht analysiert hast. Tippe für eine schnelle Prüfung.</item>
+        <item>Unbekanntes WLAN — willst du sehen, wie es abschneidet?</item>
+        <item>Sieht nach einem neuen Netzwerk aus. 30 Sekunden für eine KI-Analyse.</item>
+        <item>Neues WLAN, neue Erkenntnisse. Tippe für einen schnellen Blick.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Wie geht es deinem WLAN heute? Schau kurz nach.</item>
+        <item>Zeit für deine tägliche WLAN-Prüfung.</item>
+        <item>Eine frische KI-Analyse deines Netzwerks ist nur einen Tipp entfernt.</item>
+        <item>Schneller WLAN-Pulscheck — sieh, was um dich herum los ist.</item>
+        <item>30 Sekunden, um deine WLAN-Gesundheit zu prüfen.</item>
+        <item>Neugierig, wie es deinem WLAN heute geht?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Keine Werbung, alle Tools — zum Sonderpreis.</item>
+        <item>Günstiger zu Premium. Tippen und alles freischalten.</item>
+        <item>Dein zeitlich begrenzter Rabatt ist jetzt aktiv.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#202020" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app1="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scroll" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/go_premiumll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <include layout="@layout/go_premium" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/dashes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/go_premiumll">
+                <RelativeLayout android:id="@id/smallDashes" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/small_dash" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/largeDashes" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/large_dash" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widgetPromoCard" android:background="@drawable/widget_bg" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="8.0dp" android:layout_below="@id/dashes" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+                <ImageView android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@mipmap/ic_launcher_new" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/widgetCardTitle" android:fontFamily="sans-serif-medium" />
+                    <TextView android:textSize="12.0sp" android:textColor="#aaffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/widgetCardSubtitle" />
+                </LinearLayout>
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/colorAccent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:paddingStart="8.0dp" android:paddingEnd="4.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/routerArticleCard" android:background="@drawable/router_card_bg" android:padding="3.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="8.0dp" android:layout_below="@id/widgetPromoCard" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@id/routerCardImage" android:layout_width="82.0dp" android:layout_height="82.0dp" android:src="@drawable/ic_router_illustration" android:scaleType="centerCrop" android:contentDescription="@null" app1:shapeAppearanceOverlay="@style/RouterCardImageShape" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:ellipsize="end" android:id="@id/routerCardTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/routerCardTitle" android:maxLines="2" android:fontFamily="sans-serif-medium" />
+                    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffc81b" android:id="@id/routerCardSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/routerSheetTagline" android:fontFamily="sans-serif-medium" />
+                </LinearLayout>
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/colorAccent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:paddingStart="8.0dp" android:paddingEnd="4.0dp" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/articlesRL" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/routerArticleCard">
+                <RelativeLayout android:id="@id/articles_headline" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginTop="2.0dp">
+                    <View android:background="@drawable/article_tab_rec_line" android:layout_width="match_parent" android:layout_height="5.0dp" android:layout_marginTop="-4.0dp" android:layout_below="@id/tabs_container" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/tabs_container" android:layout_width="match_parent" android:layout_height="30.0dp" android:weightSum="1.0" android:layout_alignParentBottom="true">
+                        <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="left|center" android:id="@id/articles_title" android:background="@drawable/article_tab_rec" android:paddingLeft="30.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/insights" android:shadowColor="#000" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:layout_weight="0.55" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/user_guide_container" android:background="@drawable/guide_tab_rec" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="0.45">
+                            <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/user_guide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/uGuide" android:shadowColor="#000" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="3.0" />
+                            <ImageView android:id="@id/user_guide_image" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:src="@drawable/guide" android:adjustViewBounds="true" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/articles" android:background="#0f1b25" android:paddingBottom="25.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/articles_headline">
+                    <LinearLayout android:orientation="vertical" android:id="@id/articleCards" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/articlesRV" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

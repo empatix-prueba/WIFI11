@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aiNewNetworkNotificationBodies">
+        <item>Je hebt net verbinding gemaakt met een netwerk dat je nog niet hebt geanalyseerd. Tik voor een snelle check.</item>
+        <item>Onbekend WiFi — wil je zien hoe het ervoor staat?</item>
+        <item>Lijkt een nieuw netwerk. 30 seconden voor een AI-analyse.</item>
+        <item>Nieuw WiFi, nieuwe inzichten. Tik voor een snelle blik.</item>
+    </string-array>
+    <string-array name="aiReminderNotificationBodies">
+        <item>Hoe doet je WiFi het vandaag? Neem even een kijkje.</item>
+        <item>Tijd voor je dagelijkse WiFi-check.</item>
+        <item>Een nieuwe AI-analyse van je netwerk is één tik verwijderd.</item>
+        <item>Snelle WiFi-polscheck — kijk wat er om je heen gebeurt.</item>
+        <item>30 seconden om naar je WiFi-gezondheid te kijken.</item>
+        <item>Benieuwd hoe je WiFi het vandaag doet?</item>
+    </string-array>
+    <string-array name="sale_notif_generic_bodies">
+        <item>Geen advertenties, alle tools — voor een speciale prijs.</item>
+        <item>Word Premium voor minder. Tik om alles te ontgrendelen.</item>
+        <item>Je tijdelijke korting is nu actief.</item>
+    </string-array>
+</resources>
